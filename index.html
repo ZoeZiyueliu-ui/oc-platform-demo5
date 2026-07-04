@@ -1,0 +1,1309 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>咕录 Gulog - App Prototype</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <section class="showcase immersive-showcase" aria-label="Gulog app screens">
+        <div class="phone-grid">
+          <article class="phone focus-target highlight" data-screen="home">
+            <div class="screen-scroll">
+            <header class="screen-top">
+              <div>
+                <p>今日推荐</p>
+                <h3>咕录</h3>
+              </div>
+            </header>
+            <label class="search-box hero-search">搜索角色</label>
+            <nav class="pill-tabs home-primary-tabs" aria-label="首页分区">
+              <button class="active" data-home-tab="recommend">推荐</button>
+              <button data-home-tab="follow">关注</button>
+              <button data-home-tab="hot">热门</button>
+              <button data-home-tab="events">活动</button>
+            </nav>
+            <nav class="home-sub-tabs" aria-label="首页内容类型">
+              <button class="active" data-home-filter="character">OC/角色</button>
+              <button data-home-filter="world">世界观</button>
+            </nav>
+            <section class="home-panel feed-masonry active" data-panel="recommend">
+              <article class="feed-card tall" data-kind="character" data-jump="character">
+                <div class="art portrait-aurora"></div>
+                <div class="card-body">
+                  <span class="tag blue">原创/OC</span>
+                  <h4>夜岚 · Eclipsa</h4>
+                  <p>单养不出，可交友，慢热回关</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card tall" data-kind="character" data-jump="character">
+                <div class="art avatar-yellow"></div>
+                <div class="card-body">
+                  <span class="tag ip green">咒术回战</span>
+                  <h4 class="marquee-title">伏黑惠 · 影法术私设卡</h4>
+                  <p><i class="status-dot green"></i>同担可扩列，主打校园日常</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="character" data-jump="character">
+                <div class="art outfit-gold"></div>
+                <div class="card-body">
+                  <span class="tag blue">原创/OC</span>
+                  <h4 class="marquee-title">洛西娅 · 雪原术士</h4>
+                  <p>北境跑团 PC，欢迎递关系</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="character" data-jump="character">
+                <div class="art recruit-glow"></div>
+                <div class="card-body">
+                  <span class="tag ip red">咒术回战</span>
+                  <h4 class="marquee-title">五条悟 · 高专教师卡</h4>
+                  <p><i class="status-dot red"></i>梦向展示，设定页缓慢施工</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="character" data-jump="character">
+                <div class="art candy-pink"></div>
+                <div class="card-body">
+                  <span class="tag blue">原创/OC</span>
+                  <h4>莓川小夏 · 奶油魔女</h4>
+                  <p>轻松养崽，评论都会看</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="character" data-jump="character">
+                <div class="art mint-bunny"></div>
+                <div class="card-body">
+                  <span class="tag ip blue">咒术回战</span>
+                  <h4 class="marquee-title">狗卷棘 · 饭团语录卡</h4>
+                  <p><i class="status-dot blue"></i>默认展示，欢迎点赞收藏</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="world" data-jump="world">
+                <div class="art world-starry"></div>
+                <div class="card-body">
+                  <span class="tag yellow">原创</span>
+                  <h4>星鸢纪元 · 流亡舰队</h4>
+                  <p>长线跑团招募，舰船日志更新 12 条</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="world" data-jump="world">
+                <div class="art map-blue"></div>
+                <div class="card-body">
+                  <span class="tag blue">二创</span>
+                  <h4>东京咒术高专档案馆</h4>
+                  <p>学生履历、任务线与术式资料更新</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="world" data-jump="world">
+                <div class="art template-soft"></div>
+                <div class="card-body">
+                  <span class="tag yellow">原创</span>
+                  <h4>雾港第七夜</h4>
+                  <p>克系城镇跑团，调查员车卡中</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="world" data-jump="world">
+                <div class="art recruit-glow"></div>
+                <div class="card-body">
+                  <span class="tag blue">二创</span>
+                  <h4>涩谷事变时间线</h4>
+                  <p>关键节点卡片可横向浏览</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="world" data-jump="world">
+                <div class="art candy-pink"></div>
+                <div class="card-body">
+                  <span class="tag yellow">原创</span>
+                  <h4>糖霜群岛茶会</h4>
+                  <p>轻奇幻共创，甜品拟人阵营开放</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="world" data-jump="world">
+                <div class="art mint-bunny"></div>
+                <div class="card-body">
+                  <span class="tag yellow">原创</span>
+                  <h4>机械兔邮局</h4>
+                  <p>蒸汽童话跑团，招募记录员</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+            </section>
+            <section class="home-panel feed-masonry" data-panel="follow">
+              <article class="feed-card tall" data-kind="character" data-jump="character">
+                <div class="art avatar-yellow"></div>
+                <div class="card-body">
+                  <span class="tag ip blue">咒术回战</span>
+                  <h4>虎杖悠仁 · 训练记录</h4>
+                  <p><i class="status-dot blue"></i>刚更新了轮播背景</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="character" data-jump="character">
+                <div class="art portrait-aurora"></div>
+                <div class="card-body">
+                  <span class="tag yellow">关注角色</span>
+                  <h4>夜岚 · 新长图</h4>
+                  <p>动态水印已更新</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="character" data-jump="character">
+                <div class="art outfit-gold"></div>
+                <div class="card-body">
+                  <span class="tag blue">关注角色</span>
+                  <h4>洛西娅 · 服设追加</h4>
+                  <p>公开展示</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="character" data-jump="character">
+                <div class="art recruit-glow"></div>
+                <div class="card-body">
+                  <span class="tag ip green">咒术回战</span>
+                  <h4>钉崎野蔷薇 · 头像更新</h4>
+                  <p><i class="status-dot green"></i>新配色已公开</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="world" data-jump="world">
+                <div class="art map-blue"></div>
+                <div class="card-body">
+                  <span class="tag yellow">原创</span>
+                  <h4>白夜之城</h4>
+                  <p>新公告：共创规则更新</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="world" data-jump="world">
+                <div class="art world-starry"></div>
+                <div class="card-body">
+                  <span class="tag blue">二创</span>
+                  <h4>东京咒术高专档案馆</h4>
+                  <p>你关注的管理员更新了档案</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="world" data-jump="world">
+                <div class="art template-soft"></div>
+                <div class="card-body">
+                  <span class="tag yellow">原创</span>
+                  <h4>月海边境</h4>
+                  <p>剧情集追加 2 篇</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+              <article class="feed-card" data-kind="world" data-jump="world">
+                <div class="art recruit-glow"></div>
+                <div class="card-body">
+                  <span class="tag blue">二创</span>
+                  <h4>涩谷事变时间线</h4>
+                  <p>讨论串热度上升</p>
+                  <button class="quick-like" type="button" aria-label="点赞">♡</button>
+                </div>
+              </article>
+            </section>
+            <section class="home-panel ranking-panel" data-panel="hot">
+              <div class="rank-section">
+                <h4>OC 今日人气</h4>
+                <button class="rank-filter">OC榜</button>
+              </div>
+              <ol class="podium-rank">
+                <li class="second" data-jump="character"><strong>2</strong><div class="rank-thumb art recruit-glow"></div><span>莓川小夏</span><em>72.4w赞</em></li>
+                <li class="first" data-jump="character"><strong>1</strong><div class="rank-thumb art avatar-yellow"></div><span>夜岚</span><em>98.6w赞</em></li>
+                <li class="third" data-jump="character"><strong>3</strong><div class="rank-thumb art mint-bunny"></div><span>洛西娅</span><em>61.8w赞</em></li>
+              </ol>
+              <div class="rank-section">
+                <h4>同人角色 今日人气</h4>
+                <button class="rank-filter">同人榜</button>
+              </div>
+              <ol class="rank-list avatar-rank-slim">
+                <li data-jump="character"><strong>1</strong><div class="rank-thumb art avatar-yellow"></div><span>伏黑惠 · 影法术私设卡</span><em>热度 88.1w</em></li>
+                <li data-jump="character"><strong>2</strong><div class="rank-thumb art recruit-glow"></div><span>五条悟 · 高专教师卡</span><em>热度 80.7w</em></li>
+                <li data-jump="character"><strong>3</strong><div class="rank-thumb art mint-bunny"></div><span>狗卷棘 · 饭团语录卡</span><em>热度 66.3w</em></li>
+              </ol>
+              <div class="rank-section">
+                <h4>世界观 今日讨论度</h4>
+                <button class="rank-filter">讨论榜</button>
+              </div>
+              <ol class="rank-list world-rank">
+                <li data-jump="world"><strong>1</strong><div class="rank-thumb art world-starry"></div><span>东京咒术高专档案馆</span><em>讨论 42w</em></li>
+                <li data-jump="world"><strong>2</strong><div class="rank-thumb art map-blue"></div><span>涩谷事变时间线</span><em>讨论 18w</em></li>
+                <li data-jump="world"><strong>3</strong><div class="rank-thumb art template-soft"></div><span>咒灵资料索引</span><em>讨论 9.8w</em></li>
+              </ol>
+            </section>
+            <section class="home-panel events-panel" data-panel="events">
+              <article class="event-card primary" data-jump="market">
+                <span>进行中</span>
+                <h4>蓝黄咕卡模板挑战</h4>
+                <p>投稿模板、UI、角色页排版，优胜作品进入精选素材池。</p>
+                <button>查看活动</button>
+              </article>
+              <article class="event-card" data-jump="world">
+                <span>世界共创周</span>
+                <h4>二创世界观档案补完</h4>
+                <p>完善术式、任务记录和关系图可获得活动徽章。</p>
+              </article>
+              <article class="event-card" data-jump="character">
+                <span>灵感抽卡</span>
+                <h4>投稿你的剧情灵感</h4>
+                <p>后续可进入剧情生成抽卡玩法。</p>
+              </article>
+            </section>
+            </div>
+            <div class="bottom-nav">
+              <button class="active">⌂<span>首页</span></button>
+              <button>◎<span>世界</span></button>
+              <button class="create">＋</button>
+              <button>▣<span>招募</span></button>
+              <button class="nav-mine">◌<span>我的</span><b class="nav-badge">99+</b></button>
+            </div>
+          </article>
+
+          <article class="phone focus-target" data-screen="character">
+            <header class="screen-top compact">
+              <button class="icon-button" aria-label="返回">‹</button>
+              <h3>夜岚 · Eclipsa</h3>
+              <button class="icon-button" aria-label="更多">⋯</button>
+            </header>
+            <button class="canvas-back character-back" data-jump="editor" aria-label="返回制作">‹</button>
+            <section class="character-full-card">
+              <div class="uploaded-image-block canvas-background-image" data-drag-block data-sync-id="upload-bg" data-item-type="image" data-layer-item><span>背景图</span></div>
+              <img class="standee-pose character-standee" src="./assets/standee-pose.svg" alt="夜岚站桩预览" data-drag-block data-sync-id="standee" data-item-type="image" data-layer-item />
+              <div class="action-row character-actions">
+                <button>点赞 1.2w</button>
+                <button>评论 356</button>
+              </div>
+            </section>
+          </article>
+
+          <article class="phone focus-target" data-screen="world">
+            <div class="screen-scroll">
+            <header class="screen-top">
+              <div>
+                <p>世界观协作</p>
+                <h3>世界</h3>
+              </div>
+            </header>
+            <label class="search-box hero-search">搜索世界</label>
+            <section class="create-world-card">
+              <div>
+                <h4>新建你的世界档案馆</h4>
+                <p>可设置世界类型、共用字体、背景和咕卡模板。</p>
+              </div>
+              <button>创建</button>
+            </section>
+            <nav class="category-stack world-tabs" aria-label="招募世界类型">
+              <button class="active" data-world-tab="original">原创</button>
+              <button data-world-tab="fandom">二创</button>
+              <button data-world-tab="other">其他</button>
+            </nav>
+            <p class="recruit-intro">公开招募的世界观</p>
+            <section class="world-recruit-panel active" data-world-panel="original">
+              <article class="world-recruit-card" data-jump="worldDetail">
+                <div class="art world-starry"></div>
+                <div>
+                  <span>原创 · 长线跑团</span>
+                  <h4>星鸢纪元 · 流亡舰队</h4>
+                  <p>招募舵手、机械师和星图记录员。</p>
+                </div>
+              </article>
+              <article class="world-recruit-card" data-jump="worldDetail">
+                <div class="art map-blue"></div>
+                <div>
+                  <span>原创 · 城镇调查</span>
+                  <h4>雾港第七夜</h4>
+                  <p>克系调查团招募，地点卡和线索板开放。</p>
+                </div>
+              </article>
+              <article class="world-recruit-card" data-jump="worldDetail">
+                <div class="art candy-pink"></div>
+                <div>
+                  <span>原创 · 轻奇幻共创</span>
+                  <h4>糖霜群岛茶会</h4>
+                  <p>甜品阵营、魔女学院和节日剧情共创中。</p>
+                </div>
+              </article>
+              <article class="world-recruit-card" data-jump="worldDetail">
+                <div class="art mint-bunny"></div>
+                <div>
+                  <span>原创 · 蒸汽童话</span>
+                  <h4>机械兔邮局</h4>
+                  <p>招募邮差、发明家和失物档案管理员。</p>
+                </div>
+              </article>
+            </section>
+            <section class="world-recruit-panel" data-world-panel="fandom">
+              <article class="world-recruit-card" data-jump="worldDetail">
+                <div class="art world-starry"></div>
+                <div>
+                  <span>二创 · 档案馆</span>
+                  <h4>东京咒术高专档案馆</h4>
+                  <p>学生履历、教师档案、任务记录集中整理。</p>
+                </div>
+              </article>
+              <article class="world-recruit-card" data-jump="worldDetail">
+                <div class="art map-blue"></div>
+                <div>
+                  <span>二创 · 时间线</span>
+                  <h4>涩谷事变时间线</h4>
+                  <p>按地点查看关键事件、角色动向与讨论串。</p>
+                </div>
+              </article>
+              <article class="world-recruit-card" data-jump="worldDetail">
+                <div class="art template-soft"></div>
+                <div>
+                  <span>二创 · 索引</span>
+                  <h4>咒灵资料索引</h4>
+                  <p>等级、出现章节、术式关键词和关系备注。</p>
+                </div>
+              </article>
+              <article class="world-recruit-card" data-jump="worldDetail">
+                <div class="art recruit-glow"></div>
+                <div>
+                  <span>二创 · 共创组</span>
+                  <h4>咒术回战资料维护</h4>
+                  <p>招募时间线整理、术式资料校对和角色关系维护。</p>
+                </div>
+              </article>
+            </section>
+            <section class="world-recruit-panel" data-world-panel="other">
+              <article class="world-recruit-card" data-jump="worldDetail">
+                <div class="art template-soft"></div>
+                <div>
+                  <span>其他 · 灵感共创</span>
+                  <h4>未命名档案室</h4>
+                  <p>收纳短设定、灵感碎片和临时共创主题。</p>
+                </div>
+              </article>
+              <article class="world-recruit-card" data-jump="worldDetail">
+                <div class="art candy-pink"></div>
+                <div>
+                  <span>其他 · 短期企划</span>
+                  <h4>周末即兴跑团</h4>
+                  <p>轻量车卡，适合试跑和一日剧情。</p>
+                </div>
+              </article>
+            </section>
+            </div>
+            <div class="bottom-nav">
+              <button>⌂<span>首页</span></button>
+              <button class="active">◎<span>世界</span></button>
+              <button class="create">＋</button>
+              <button>▣<span>招募</span></button>
+              <button class="nav-mine">◌<span>我的</span><b class="nav-badge">99+</b></button>
+            </div>
+          </article>
+
+          <article class="phone focus-target" data-screen="worldDetail">
+            <header class="screen-top world-project-top">
+              <button class="icon-button" data-jump="world" aria-label="返回">‹</button>
+              <div>
+                <p>世界企划 / 共创空间</p>
+                <h3 data-world-project-title>星鸢纪元 · 流亡舰队</h3>
+              </div>
+            </header>
+            <div class="screen-scroll world-project-scroll">
+              <section class="world-project-hero">
+                <div class="art world-starry"></div>
+                <div>
+                  <span>公开招募中</span>
+                  <h4>舰队档案馆</h4>
+                  <p>公告、聊天、角色资料和剧情集集中维护。</p>
+                </div>
+              </section>
+              <section class="world-project-block chat-block">
+                <div class="panel-title">
+                  <h4>企划群聊</h4>
+                  <small>点击进入</small>
+                </div>
+                <div class="group-chat-card">
+                  <div class="group-avatar">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+                  <div>
+                    <strong>星鸢舰队共创群</strong>
+                    <p>12 人在线 · 公告、剧情、档案同步讨论</p>
+                  </div>
+                  <button>进入群聊</button>
+                </div>
+              </section>
+              <section class="world-project-block notice-block">
+                <div class="panel-title">
+                  <h4>公告</h4>
+                  <small>置顶</small>
+                </div>
+                <article>
+                  <strong>本周共创目标</strong>
+                  <p>补完三名 NPC 档案、确认舰队主线第二幕，以及整理专有名词。</p>
+                </article>
+              </section>
+              <section class="world-project-block archive-block">
+                <div class="panel-title">
+                  <h4>档案馆</h4>
+                  <small>点击进入</small>
+                </div>
+                <div class="archive-grid">
+                  <button data-jump="worldStories">剧情集</button>
+                  <button data-jump="worldCharacters">角色档案</button>
+                  <button data-jump="worldTerms">专有名词</button>
+                  <button data-jump="relationshipGraph">人物关系图</button>
+                  <button data-jump="sharedGallery">共享图册</button>
+                </div>
+              </section>
+              <section class="world-project-block admin-block">
+                <div class="panel-title">
+                  <h4>管理</h4>
+                  <small>管理员可见</small>
+                </div>
+                <div class="admin-actions">
+                  <button>设置公用字体</button>
+                  <button>更换企划背景</button>
+                  <button data-toggle-lexicon>关闭专有词共编</button>
+                </div>
+              </section>
+              <div class="world-popover" data-world-popover hidden>
+                <div class="popover-head">
+                  <strong data-popover-title>星轨潮汐</strong>
+                  <button data-close-popover aria-label="关闭">×</button>
+                </div>
+                <p data-popover-note>预览模式 · 仅查看</p>
+                <textarea data-popover-editor readonly></textarea>
+                <div class="popover-character" data-popover-character hidden>
+                  <div class="art avatar-yellow"></div>
+                  <div>
+                    <strong data-character-name>岚</strong>
+                    <p data-character-desc>舰队导航员 / 擅长星图解读</p>
+                  </div>
+                </div>
+                <button data-save-popover hidden>保存到档案</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="phone focus-target" data-screen="worldStories">
+            <header class="screen-top world-project-top">
+              <button class="icon-button" data-jump="worldDetail" aria-label="返回">‹</button>
+              <div>
+                <p>档案馆 / 剧情集</p>
+                <h3>第三航线的遗迹坐标</h3>
+              </div>
+            </header>
+            <section class="archive-fixed-panel story-fixed-panel" data-world-mode="preview">
+              <div class="panel-title">
+                <h4>剧情集</h4>
+                <div class="archive-title-actions">
+                  <button class="archive-add-link" data-jump="addStoryChapter" aria-label="新增剧情">＋</button>
+                  <div class="mode-switch" aria-label="剧情模式">
+                    <button class="active" data-story-mode="preview">预览</button>
+                    <button data-story-mode="edit">编辑</button>
+                  </div>
+                </div>
+              </div>
+              <nav class="story-toc" aria-label="剧情目录">
+                <button data-story-target="story-evacuation">第一幕 · 撤离日</button>
+                <button class="active" data-story-target="story-bridge">第二幕 · 舰桥记录</button>
+                <button data-story-target="story-echo">第三幕 · 银灯回声</button>
+                <button data-story-target="story-lighthouse">第四幕 · 旧港灯塔</button>
+                <button data-story-target="story-signal">第五幕 · 归航信号</button>
+              </nav>
+            </section>
+            <div class="screen-scroll world-project-scroll">
+              <section class="world-project-block story-block" data-world-mode="preview">
+                <article class="story-entry" id="story-evacuation">
+                  <span class="story-label">第一幕 · 撤离日</span>
+                  <h4 data-story-editable>黑箱舱门开启前</h4>
+                  <p data-story-editable>
+                    舰队在旧港完成最后一次补给后，
+                    <mark class="linked-character" data-character="雾见" data-owner="other">雾见</mark>
+                    将未归档的遗迹拓片交给
+                    <mark class="linked-character" data-character="岚" data-owner="self">岚</mark>
+                    。拓片边缘反复出现
+                    <mark class="linked-term" data-term="银灯协议">银灯协议</mark>
+                    的短码，像是在提醒他们不要相信主航线。
+                  </p>
+                </article>
+                <article class="story-entry" id="story-bridge">
+                  <span class="story-label">第二幕 · 舰桥记录</span>
+                  <h4 data-story-editable>第三航线的遗迹坐标</h4>
+                  <p data-story-editable>
+                    <mark class="linked-character" data-character="岚" data-owner="self">岚</mark>
+                    在校准
+                    <mark class="linked-term" data-term="星轨潮汐">星轨潮汐</mark>
+                    的时候发现
+                    <mark class="linked-term" data-term="第三航线">第三航线</mark>
+                    出现短暂回声。记录员
+                    <mark class="linked-character locked" data-character="雾见" data-owner="other">雾见</mark>
+                    判断这不是普通跃迁，而是
+                    <mark class="linked-term" data-term="银灯协议">银灯协议</mark>
+                    被动启动后的残留。
+                  </p>
+                </article>
+                <article class="story-entry" id="story-echo">
+                  <span class="story-label">第三幕 · 银灯回声</span>
+                  <h4 data-story-editable>雾区里的第二个坐标</h4>
+                  <p data-story-editable>
+                    当
+                    <mark class="linked-term" data-term="第三航线">第三航线</mark>
+                    的坐标重新亮起，舰桥所有记录仪同时写入同一句话：如果
+                    <mark class="linked-term" data-term="星轨潮汐">星轨潮汐</mark>
+                    倒流，先保存人物档案，再保存航线。
+                  </p>
+                </article>
+                <article class="story-entry" id="story-lighthouse">
+                  <span class="story-label">第四幕 · 旧港灯塔</span>
+                  <h4 data-story-editable>灯塔维护员的备忘录</h4>
+                  <p data-story-editable>
+                    <mark class="linked-character" data-character="星灯" data-owner="self">星灯</mark>
+                    在废弃港口找到一份维护记录，里面写着
+                    <mark class="linked-term" data-term="旧港灯塔">旧港灯塔</mark>
+                    只会在银色雾潮退去后的七分钟里亮起。岚判断这不是普通导航灯，而是第三航线留下的校准节点。
+                  </p>
+                </article>
+                <article class="story-entry" id="story-signal">
+                  <span class="story-label">第五幕 · 归航信号</span>
+                  <h4 data-story-editable>给未来船员的短讯</h4>
+                  <p data-story-editable>
+                    舰桥收到一段来自未来时间戳的回信，署名是
+                    <mark class="linked-character" data-character="白昼" data-owner="other">白昼</mark>
+                    。短讯提到如果
+                    <mark class="linked-term" data-term="归航信标">归航信标</mark>
+                    被点亮，所有角色档案都需要同步到共享档案馆，避免记忆被潮汐冲散。
+                  </p>
+                </article>
+              </section>
+            </div>
+            <div class="bottom-nav">
+              <button>⌂<span>首页</span></button>
+              <button class="active">◎<span>世界</span></button>
+              <button class="create">＋</button>
+              <button>▣<span>招募</span></button>
+              <button class="nav-mine">◌<span>我的</span><b class="nav-badge">99+</b></button>
+            </div>
+          </article>
+
+          <article class="phone focus-target" data-screen="worldCharacters">
+            <header class="screen-top world-project-top">
+              <button class="icon-button" data-jump="worldDetail" aria-label="返回">‹</button>
+              <div>
+                <p>档案馆 / 角色档案</p>
+                <h3>角色档案</h3>
+              </div>
+            </header>
+            <section class="archive-fixed-panel">
+              <div class="panel-title">
+                <h4>角色档案</h4>
+                <div class="archive-title-actions">
+                  <small>点击人物查看</small>
+                  <button class="archive-add-link" data-jump="addCharacter" aria-label="新增角色">＋</button>
+                </div>
+              </div>
+            </section>
+            <div class="screen-scroll world-project-scroll">
+              <section class="world-project-block character-archive-block">
+                <div class="character-archive-list">
+                  <article data-character-open="岚" data-owner="self">
+                    <div class="art avatar-yellow"></div>
+                    <div>
+                      <strong>岚</strong>
+                      <p>舰队导航员 / 所属用户可编辑 / 擅长星图解读</p>
+                    </div>
+                    <span>我的角色</span>
+                  </article>
+                  <article data-character-open="雾见" data-owner="other">
+                    <div class="art portrait-aurora"></div>
+                    <div>
+                      <strong>雾见</strong>
+                      <p>记录员 / 他人角色只读 / 擅长遗迹语言</p>
+                    </div>
+                    <span>只读</span>
+                  </article>
+                  <article data-character-open="星灯" data-owner="self">
+                    <div class="art mint-bunny"></div>
+                    <div>
+                      <strong>星灯</strong>
+                      <p>灯塔维护员 / 我的角色 / 擅长解读旧港信号</p>
+                    </div>
+                    <span>我的角色</span>
+                  </article>
+                  <article data-character-open="海砂" data-owner="self">
+                    <div class="art candy-pink"></div>
+                    <div>
+                      <strong>海砂</strong>
+                      <p>补给官 / 我的角色 / 负责遗迹物资与舰队账册</p>
+                    </div>
+                    <span>我的角色</span>
+                  </article>
+                  <article data-character-open="白昼" data-owner="other">
+                    <div class="art recruit-glow"></div>
+                    <div>
+                      <strong>白昼</strong>
+                      <p>未来观测员 / 他人角色只读 / 留下归航信号</p>
+                    </div>
+                    <span>只读</span>
+                  </article>
+                  <article data-character-open="鸢尾" data-owner="other">
+                    <div class="art map-blue"></div>
+                    <div>
+                      <strong>鸢尾</strong>
+                      <p>档案管理员 / 他人角色只读 / 负责共享图册</p>
+                    </div>
+                    <span>只读</span>
+                  </article>
+                </div>
+              </section>
+            </div>
+            <div class="bottom-nav">
+              <button>⌂<span>首页</span></button>
+              <button class="active">◎<span>世界</span></button>
+              <button class="create">＋</button>
+              <button>▣<span>招募</span></button>
+              <button class="nav-mine">◌<span>我的</span><b class="nav-badge">99+</b></button>
+            </div>
+          </article>
+
+          <article class="phone focus-target" data-screen="worldTerms">
+            <header class="screen-top world-project-top">
+              <button class="icon-button" data-jump="worldDetail" aria-label="返回">‹</button>
+              <div>
+                <p>档案馆 / 专有名词</p>
+                <h3>专有名词档案</h3>
+              </div>
+            </header>
+            <section class="archive-fixed-panel" data-world-mode="preview">
+              <div class="panel-title">
+                <h4>专有名词档案</h4>
+                <div class="archive-title-actions">
+                  <button class="archive-add-link" data-jump="addVocabulary" aria-label="新增词汇">＋</button>
+                  <div class="mode-switch" aria-label="专有名词模式">
+                    <button class="active" data-story-mode="preview">预览</button>
+                    <button data-story-mode="edit">编辑</button>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <div class="screen-scroll world-project-scroll">
+              <section class="world-project-block lexicon-block" data-world-mode="preview">
+                <div class="lexicon-list">
+                  <article data-term-card="星轨潮汐" data-term-open="星轨潮汐">
+                    <strong>星轨潮汐</strong>
+                    <p data-term-def-display="星轨潮汐">舰队跃迁前后出现的星图偏移现象，会影响航线判断。</p>
+                  </article>
+                  <article data-term-card="第三航线" data-term-open="第三航线">
+                    <strong>第三航线</strong>
+                    <p data-term-def-display="第三航线">流亡舰队早期使用的隐秘航道，目前只剩残缺坐标。</p>
+                  </article>
+                  <article data-term-card="银灯协议" data-term-open="银灯协议">
+                    <strong>银灯协议</strong>
+                    <p data-term-def-display="银灯协议">旧纪元救援协议，触发后会广播遗迹坐标和求救信号。</p>
+                  </article>
+                  <article data-term-card="旧港灯塔" data-term-open="旧港灯塔">
+                    <strong>旧港灯塔</strong>
+                    <p data-term-def-display="旧港灯塔">第三航线末端的导航设施，只有银灯协议启动后才会短暂显形。</p>
+                  </article>
+                  <article data-term-card="归航信标" data-term-open="归航信标">
+                    <strong>归航信标</strong>
+                    <p data-term-def-display="归航信标">用于把失散船员坐标写回共享档案馆的信号装置。</p>
+                  </article>
+                  <article data-term-card="雾潮窗口" data-term-open="雾潮窗口">
+                    <strong>雾潮窗口</strong>
+                    <p data-term-def-display="雾潮窗口">星轨潮汐退去后的短暂安全时段，适合校准航线。</p>
+                  </article>
+                  <article data-term-card="共享档案馆" data-term-open="共享档案馆">
+                    <strong>共享档案馆</strong>
+                    <p data-term-def-display="共享档案馆">企划成员共同维护的角色、剧情和专有词资料库。</p>
+                  </article>
+                </div>
+              </section>
+            </div>
+            <div class="bottom-nav">
+              <button>⌂<span>首页</span></button>
+              <button class="active">◎<span>世界</span></button>
+              <button class="create">＋</button>
+              <button>▣<span>招募</span></button>
+              <button class="nav-mine">◌<span>我的</span><b class="nav-badge">99+</b></button>
+            </div>
+          </article>
+
+          <article class="phone focus-target archive-add-phone" data-screen="addStoryChapter">
+            <header class="screen-top world-project-top">
+              <button class="icon-button" data-jump="worldStories" aria-label="返回">‹</button>
+              <div>
+                <p>新增 / 剧情集</p>
+                <h3>AddStoryChapterView</h3>
+              </div>
+            </header>
+            <div class="screen-scroll archive-add-scroll">
+              <form class="archive-add-form" data-add-form="story">
+                <label>章节序号<input name="label" value="第四幕 · 星港回信" /></label>
+                <label>标题<input name="title" value="星港回信" /></label>
+                <label>正文<textarea name="body">岚收到来自旧星港的短讯，里面提到第三航线的末端还有一座未登记灯塔。</textarea></label>
+                <button type="submit">保存剧情</button>
+              </form>
+            </div>
+          </article>
+
+          <article class="phone focus-target archive-add-phone" data-screen="addCharacter">
+            <header class="screen-top world-project-top">
+              <button class="icon-button" data-jump="worldCharacters" aria-label="返回">‹</button>
+              <div>
+                <p>新增 / 角色档案</p>
+                <h3>AddCharacterView</h3>
+              </div>
+            </header>
+            <div class="screen-scroll archive-add-scroll">
+              <form class="archive-add-form" data-add-form="character">
+                <label>角色名称<input name="name" value="星灯" /></label>
+                <label>上传图片<input name="image" type="file" accept="image/png,image/jpeg,image/webp" /></label>
+                <label>选择已有角色卡
+                  <select name="sourceCard">
+                    <option>不选择，创建新档案</option>
+                    <option>夜岚 · Eclipsa</option>
+                    <option>伏黑惠 · 影法术私设卡</option>
+                    <option>五条悟 · 高专教师卡</option>
+                  </select>
+                </label>
+                <label>简介<textarea name="desc">灯塔维护员 / 我的角色 / 擅长解读旧港信号</textarea></label>
+                <button type="submit">保存角色</button>
+              </form>
+            </div>
+          </article>
+
+          <article class="phone focus-target archive-add-phone" data-screen="addVocabulary">
+            <header class="screen-top world-project-top">
+              <button class="icon-button" data-jump="worldTerms" aria-label="返回">‹</button>
+              <div>
+                <p>新增 / 专有名词</p>
+                <h3>AddVocabularyView</h3>
+              </div>
+            </header>
+            <div class="screen-scroll archive-add-scroll">
+              <form class="archive-add-form" data-add-form="vocabulary">
+                <label>词汇<input name="term" value="旧港灯塔" /></label>
+                <label>定义<textarea name="definition">第三航线末端的导航设施，只有银灯协议启动后才会短暂显形。</textarea></label>
+                <button type="submit">保存词汇</button>
+              </form>
+            </div>
+          </article>
+
+          <article class="phone focus-target archive-tool-phone" data-screen="relationshipGraph">
+            <header class="screen-top world-project-top">
+              <button class="icon-button" data-jump="worldDetail" aria-label="返回">‹</button>
+              <div>
+                <p>档案馆 / 人物关系图</p>
+                <h3>人物关系图</h3>
+              </div>
+            </header>
+            <section class="archive-fixed-panel relationship-graph-v2">
+              <div class="panel-title">
+                <h4>人物关系图</h4>
+                <div class="archive-title-actions">
+                  <div class="mode-switch" aria-label="关系图模式">
+                    <button class="active" data-graph-mode-v2="preview">预览</button>
+                    <button data-graph-mode-v2="edit">编辑</button>
+                  </div>
+                </div>
+              </div>
+              <div class="graph-toolbar relationship-toolbar-v2">
+                <button class="graph-icon-button graph-edit-only" data-open-node-sheet-v2 aria-label="添加节点">＋</button>
+                <button class="graph-icon-button graph-edit-only" data-start-relationship-pick-v2 aria-label="添加关系">⌁</button>
+                <button class="graph-icon-button" data-graph-zoom-v2="in" aria-label="放大">＋</button>
+                <button class="graph-icon-button" data-graph-zoom-v2="out" aria-label="缩小">－</button>
+                <button class="graph-icon-button" data-graph-reset-v2 aria-label="居中">⌖</button>
+              </div>
+              <p class="graph-pick-hint" data-graph-pick-hint-v2 hidden></p>
+            </section>
+            <div class="screen-scroll world-project-scroll">
+              <section class="world-project-block graph-editor-block relationship-graph-canvas-v2">
+                <div class="relationship-canvas-wrap">
+                  <div class="relationship-canvas" data-relationship-canvas-v2>
+                    <svg data-relationship-svg-v2 aria-hidden="true"></svg>
+                    <div class="relationship-nodes" data-relationship-nodes-v2></div>
+                  </div>
+                </div>
+                <section class="graph-sheet graph-edit-only" data-node-sheet-v2 hidden>
+                  <div class="sheet-head">
+                    <strong>添加角色节点</strong>
+                    <button type="button" data-close-node-sheet-v2 aria-label="关闭">×</button>
+                  </div>
+                  <p data-node-sheet-message-v2></p>
+                  <div class="node-choice-list" data-node-choice-list-v2></div>
+                </section>
+                <form class="relationship-form graph-edit-only" data-relationship-form-v2 hidden>
+                  <div class="sheet-head">
+                    <strong data-relationship-sheet-title-v2>CreateRelationship Sheet</strong>
+                    <button type="button" data-close-relationship-sheet-v2 aria-label="关闭">×</button>
+                  </div>
+                  <div class="relationship-form-grid">
+                    <input name="from" type="hidden" />
+                    <input name="to" type="hidden" />
+                    <label>关系名称<input name="type" value="朋友" placeholder="朋友 / 实验对象 / 曾经的队友" /></label>
+                    <label>线条颜色
+                      <div class="relation-color-row">
+                        <button type="button" data-edge-color-v2="#2f76f6" class="active" style="--edge-color:#2f76f6" aria-label="蓝"></button>
+                        <button type="button" data-edge-color-v2="#f6b800" style="--edge-color:#f6b800" aria-label="黄"></button>
+                        <button type="button" data-edge-color-v2="#ef5350" style="--edge-color:#ef5350" aria-label="红"></button>
+                        <button type="button" data-edge-color-v2="#8f6df6" style="--edge-color:#8f6df6" aria-label="紫"></button>
+                        <button type="button" data-edge-color-v2="#35b779" style="--edge-color:#35b779" aria-label="绿"></button>
+                        <button type="button" data-edge-color-v2="#8a95a8" style="--edge-color:#8a95a8" aria-label="灰"></button>
+                      </div>
+                      <input name="color" type="hidden" value="#2f76f6" />
+                    </label>
+                    <label>样式
+                      <select name="lineStyle">
+                        <option value="solid">实线</option>
+                        <option value="dashed">虚线</option>
+                        <option value="dotted">点线</option>
+                      </select>
+                    </label>
+                    <label>备注<textarea name="note">共同调查第三航线的遗迹坐标。</textarea></label>
+                  </div>
+                  <div class="relationship-actions">
+                    <button type="submit">保存关系线</button>
+                    <button type="button" data-delete-graph-edge-v2>删除选中关系</button>
+                  </div>
+                </form>
+              </section>
+            </div>
+          </article>
+
+          <article class="phone focus-target archive-tool-phone" data-screen="sharedGallery">
+            <header class="screen-top world-project-top">
+              <button class="icon-button" data-jump="worldDetail" aria-label="返回">‹</button>
+              <div>
+                <p>档案馆 / 共享图册</p>
+                <h3>共享图册</h3>
+              </div>
+            </header>
+            <section class="archive-fixed-panel">
+              <div class="panel-title">
+                <h4>共享图册</h4>
+                <div class="archive-title-actions">
+                  <button class="archive-add-link" data-gallery-new-folder aria-label="新建文件夹">＋</button>
+                  <button class="archive-add-link" data-gallery-more aria-label="更多操作">⋯</button>
+                </div>
+              </div>
+              <nav class="gallery-folder-tabs" data-gallery-folders aria-label="图册分类"></nav>
+            </section>
+            <div class="screen-scroll world-project-scroll">
+              <section class="world-project-block gallery-editor-block">
+                <div class="gallery-search-card">
+                  <span>搜索图片 / 文件夹</span>
+                  <button data-gallery-more>管理</button>
+                </div>
+                <div class="gallery-controls" data-gallery-sheet hidden>
+                  <div class="sheet-head">
+                    <strong>图册操作</strong>
+                    <button type="button" data-gallery-close-sheet aria-label="关闭">×</button>
+                  </div>
+                  <input data-gallery-folder-name aria-label="文件夹名称" placeholder="文件夹名称" />
+                  <button data-gallery-rename-folder>重命名</button>
+                  <button data-gallery-delete-folder>删除文件夹</button>
+                  <label class="gallery-upload">上传图片<input data-gallery-upload type="file" accept="image/png,image/jpeg,image/webp" multiple /></label>
+                </div>
+                <div class="gallery-grid" data-gallery-grid></div>
+              </section>
+            </div>
+            <div class="gallery-preview" data-gallery-preview hidden>
+              <button data-gallery-close-preview aria-label="关闭">×</button>
+              <img alt="共享图册大图预览" />
+              <div>
+                <strong data-gallery-preview-title>图片</strong>
+                <p data-gallery-preview-note></p>
+              </div>
+            </div>
+          </article>
+
+          <article class="phone focus-target" data-screen="market">
+            <div class="screen-scroll">
+            <header class="screen-top">
+              <div>
+                <p>招募 / 互助 / 共创</p>
+                <h3>招募（互助）</h3>
+              </div>
+            </header>
+            <label class="search-box hero-search">搜索招募</label>
+            <section class="market-banner" data-market-jump="visual">
+              <strong>互助招募广场</strong>
+              <p>发布角色、服装、视觉和文字需求，寻找共创老师</p>
+              <button>发布招募</button>
+            </section>
+            <nav class="icon-tabs market-tabs" aria-label="招募分类">
+              <button class="active" data-market-tab="visual">视觉设计</button>
+              <button data-market-tab="role">角色设计</button>
+              <button data-market-tab="outfit">服装设计</button>
+              <button data-market-tab="text">文字创作</button>
+            </nav>
+            <section class="shop-grid market-panel active" data-market-panel="visual">
+              <article>
+                <div class="art template-soft"></div>
+                <span>视觉设计</span>
+                <strong>求老师帮我的企划做主视觉</strong>
+                <small class="creator-id">互助 · 主视觉</small>
+                <p><b>招募中</b><em>(1/2)</em></p>
+              </article>
+              <article>
+                <div class="art map-blue"></div>
+                <span>视觉设计</span>
+                <strong>有没有老师能帮我排世界观设定页</strong>
+                <small class="creator-id">共创 · 设定页</small>
+                <p><b>招募中</b><em>(2/4)</em></p>
+              </article>
+              <article>
+                <div class="art candy-pink"></div>
+                <span>视觉设计</span>
+                <strong>跑团宣传图想找老师一起做</strong>
+                <small class="creator-id">互助 · 今天发布</small>
+                <p><b>招募中</b><em>(3/6)</em></p>
+              </article>
+              <article>
+                <div class="art mint-bunny"></div>
+                <span>视觉设计</span>
+                <strong>空壳设征集封面和氛围图</strong>
+                <small class="creator-id">长期 · 可扩列</small>
+                <p><b>招募中</b><em>(1/3)</em></p>
+              </article>
+            </section>
+            <section class="shop-grid market-panel" data-market-panel="role">
+              <article>
+                <div class="art avatar-yellow"></div>
+                <span>角色设计</span>
+                <strong>想找老师补完咒术系原创角色</strong>
+                <small class="creator-id">互助 · 人设补完</small>
+                <p><b>招募中</b><em>(2/2)</em></p>
+              </article>
+              <article>
+                <div class="art portrait-aurora"></div>
+                <span>角色设计</span>
+                <strong>术式和性格都卡住了，蹲共创</strong>
+                <small class="creator-id">共创 · 可交友</small>
+                <p><b>招募中</b><em>(1/4)</em></p>
+              </article>
+              <article>
+                <div class="art candy-pink"></div>
+                <span>角色设计</span>
+                <strong>有没有老师帮我做人设图关键词</strong>
+                <small class="creator-id">互助 · 今天发布</small>
+                <p><b>招募中</b><em>(3/5)</em></p>
+              </article>
+              <article>
+                <div class="art mint-bunny"></div>
+                <span>角色设计</span>
+                <strong>空壳设求故事钩子和人物动机</strong>
+                <small class="creator-id">互助 · 动机补完</small>
+                <p><b>招募中</b><em>(1/2)</em></p>
+              </article>
+            </section>
+            <section class="shop-grid market-panel" data-market-panel="outfit">
+              <article>
+                <div class="art outfit-gold"></div>
+                <span>服装设计</span>
+                <strong>奶油黄仪式服想找老师共创</strong>
+                <small class="creator-id">互助 · 仪式服</small>
+                <p><b>招募中</b><em>(2/3)</em></p>
+              </article>
+              <article>
+                <div class="art mint-bunny"></div>
+                <span>服装设计</span>
+                <strong>薄荷兔邮差制服求细化设定</strong>
+                <small class="creator-id">共创 · 可扩列</small>
+                <p><b>招募中</b><em>(1/2)</em></p>
+              </article>
+              <article>
+                <div class="art template-soft"></div>
+                <span>服装设计</span>
+                <strong>想给主角团做一套校服变体</strong>
+                <small class="creator-id">互助 · 今天发布</small>
+                <p><b>招募中</b><em>(3/6)</em></p>
+              </article>
+              <article>
+                <div class="art candy-pink"></div>
+                <span>服装设计</span>
+                <strong>古风小队服设求老师一起改</strong>
+                <small class="creator-id">长期 · 古风服设</small>
+                <p><b>招募中</b><em>(2/5)</em></p>
+              </article>
+            </section>
+            <section class="shop-grid market-panel" data-market-panel="text">
+              <article>
+                <div class="art world-starry"></div>
+                <span>文字创作</span>
+                <strong>有没有老师帮我创作文字世界观</strong>
+                <small class="creator-id">互助 · 世界观</small>
+                <p><b>招募中</b><em>(1/2)</em></p>
+              </article>
+              <article>
+                <div class="art template-soft"></div>
+                <span>文字创作</span>
+                <strong>空壳设征集故事和主线事件</strong>
+                <small class="creator-id">共创 · 今天发布</small>
+                <p><b>招募中</b><em>(3/6)</em></p>
+              </article>
+              <article>
+                <div class="art candy-pink"></div>
+                <span>文字创作</span>
+                <strong>跑团 NPC 登场台词求帮看</strong>
+                <small class="creator-id">互助 · 可交友</small>
+                <p><b>招募中</b><em>(2/4)</em></p>
+              </article>
+              <article>
+                <div class="art mint-bunny"></div>
+                <span>文字创作</span>
+                <strong>轻奇幻城镇设定想找搭子</strong>
+                <small class="creator-id">长期 · 城镇设定</small>
+                <p><b>招募中</b><em>(1/3)</em></p>
+              </article>
+            </section>
+            </div>
+            <div class="bottom-nav">
+              <button>⌂<span>首页</span></button>
+              <button>◎<span>世界</span></button>
+              <button class="create">＋</button>
+              <button class="active">▣<span>招募</span></button>
+              <button class="nav-mine">◌<span>我的</span><b class="nav-badge">99+</b></button>
+            </div>
+          </article>
+
+          <article class="phone focus-target" data-screen="mine">
+            <header class="screen-top">
+              <div>
+                <p>用户主页 / 我的创作</p>
+                <h3>我的</h3>
+              </div>
+              <button class="icon-button" aria-label="设置">⚙</button>
+            </header>
+            <div class="screen-scroll">
+            <section class="profile-card">
+              <div class="avatar art avatar-yellow"></div>
+              <div>
+                <h4>星海路标</h4>
+                <p>10C936 · 视觉/世界观设计</p>
+              </div>
+              <button>编辑</button>
+              <div class="stats-row profile-stats">
+                <div><strong>32</strong><span>关注</span></div>
+                <div><strong>1.2w</strong><span>粉丝</span></div>
+                <div><strong>8.9w</strong><span>获赞</span></div>
+              </div>
+            </section>
+            <section class="entry-panel">
+              <div class="panel-title">
+                <h4>我的人设</h4>
+                <button data-jump="editor">新建角色</button>
+              </div>
+              <div class="character-row">
+                <article><div class="art portrait-aurora"></div><span>夜岚</span></article>
+                <article><div class="art avatar-yellow"></div><span>卡尔文</span></article>
+                <article><div class="art outfit-gold"></div><span>洛西娅</span></article>
+                <article><div class="art candy-pink"></div><span>小夏</span></article>
+                <article><div class="art mint-bunny"></div><span>薄荷兔</span></article>
+              </div>
+            </section>
+            <section class="entry-panel guide-card">
+              <div>
+                <h4>招募互助进度</h4>
+                <p>跟进互助响应、共创节点和招募状态。</p>
+              </div>
+              <button>查看</button>
+              <div class="guchuang-recruit-strip">
+                <article>
+                  <span>招募中</span>
+                  <strong>人设图老师确认草稿</strong>
+                </article>
+                <article>
+                  <span>待反馈</span>
+                  <strong>空壳设故事大纲</strong>
+                </article>
+                <article>
+                  <span>排期中</span>
+                  <strong>糖果废土世界观补完</strong>
+                </article>
+              </div>
+            </section>
+            <section class="entry-panel">
+              <div class="panel-title">
+                <h4>我的拥有</h4>
+                <small>仅自己可见</small>
+              </div>
+              <div class="inventory-row">
+                <span><i>▧</i>素材 48</span>
+                <span><i>▤</i>模板 12</span>
+                <span><i>◫</i>衣柜 9</span>
+                <span><i>◎</i>世界 5</span>
+                <span data-jump="favorites"><i>◆</i>我的收藏 <b data-favorite-count>0</b></span>
+              </div>
+            </section>
+            <section class="entry-panel creator-channel">
+              <div>
+                <h4>认证创作者渠道</h4>
+                <p>提交作品集，开通招募、互助和合作进度管理。</p>
+              </div>
+              <button>申请</button>
+            </section>
+            </div>
+            <div class="bottom-nav">
+              <button>⌂<span>首页</span></button>
+              <button>◎<span>世界</span></button>
+              <button class="create">＋</button>
+              <button>▣<span>招募</span></button>
+              <button class="active nav-mine">◌<span>我的</span><b class="nav-badge">99+</b></button>
+            </div>
+          </article>
+
+          <article class="phone focus-target" data-screen="favorites">
+            <header class="screen-top">
+              <button class="icon-button" data-jump="mine" aria-label="返回">‹</button>
+              <div>
+                <p>我的拥有 / 招募收藏</p>
+                <h3>我的收藏</h3>
+              </div>
+              <label class="search-box hero-search favorite-search">搜索收藏</label>
+            </header>
+            <div class="screen-scroll">
+              <nav class="icon-tabs market-tabs favorite-tabs" aria-label="收藏分类">
+                <button class="active" data-favorite-tab="all">全部</button>
+                <button data-favorite-tab="visual">视觉设计</button>
+                <button data-favorite-tab="role">角色设计</button>
+                <button data-favorite-tab="text">文字创作</button>
+              </nav>
+              <section class="shop-grid favorite-market-grid" data-favorite-list>
+                <p class="favorite-empty">收藏招募帖子后会出现在这里。</p>
+              </section>
+            </div>
+            <div class="bottom-nav">
+              <button>⌂<span>首页</span></button>
+              <button>◎<span>世界</span></button>
+              <button class="create">＋</button>
+              <button>▣<span>招募</span></button>
+              <button class="active nav-mine">◌<span>我的</span><b class="nav-badge">99+</b></button>
+            </div>
+          </article>
+
+          <article class="phone editor-phone focus-target" data-screen="editor">
+            <header class="screen-top compact">
+              <button class="icon-button" aria-label="返回">‹</button>
+              <h3>人设卡制作</h3>
+              <div class="editor-actions">
+                <button class="icon-button" aria-label="导出">⇪</button>
+                <button class="save-button" data-jump="character">保存</button>
+              </div>
+            </header>
+            <button class="canvas-back editor-back" data-jump="mine" aria-label="返回我的">‹</button>
+            <div class="editor-side-tools" aria-label="画布工具">
+              <button class="active" data-editor-tool="font" aria-label="文字框">T</button>
+              <button data-editor-tool="shape" aria-label="增加图形">◇</button>
+              <button data-editor-tool="sticker" aria-label="贴纸">✦</button>
+              <button data-editor-tool="background" aria-label="上传图片">▧</button>
+              <button data-editor-tool="layer" aria-label="图层">☰</button>
+            </div>
+            <div class="editor-corner-actions" aria-label="画布操作">
+              <button aria-label="分享">⇪</button>
+              <button data-jump="character" aria-label="预览">◉</button>
+              <button data-jump="character" aria-label="保存">✓</button>
+            </div>
+            <section class="editor-canvas">
+              <div class="uploaded-image-block canvas-background-image" data-drag-block data-sync-id="upload-bg" data-item-type="image" data-layer-item><span>背景图</span></div>
+              <img class="standee-pose editor-standee" src="./assets/standee-pose.svg" alt="人设站桩预览" data-drag-block data-sync-id="standee" data-item-type="image" data-layer-item />
+            </section>
+            <section class="editor-tools" aria-hidden="true"></section>
+            <section class="editor-panel" data-editor-panel="font">
+              <div class="font-layer">
+                <span>选择字体</span>
+                <details>
+                  <summary>霞鹜文楷</summary>
+                  <button>霞鹜文楷</button>
+                  <button>得意黑</button>
+                  <button>悠哉字体</button>
+                  <button>手写圆体</button>
+                </details>
+              </div>
+              <div class="font-layer">
+                <span>字号</span>
+                <details>
+                  <summary>14</summary>
+                  <button>12</button>
+                  <button>14</button>
+                  <button>16</button>
+                  <button>18</button>
+                  <button>24</button>
+                </details>
+              </div>
+              <div class="font-layer color-layer">
+                <span>颜色</span>
+                <strong>手动输入 / 色盘</strong>
+                <div class="color-pad" data-color-pad>
+                  <span class="color-handle" data-color-handle></span>
+                </div>
+              </div>
+              <div class="font-layer">
+                <span>透明度</span>
+                <input type="range" min="20" max="100" value="100" data-text-opacity-range aria-label="字体透明度" />
+                <strong data-text-opacity-value>100%</strong>
+              </div>
+            </section>
+            <section class="editor-panel shape-panel" data-editor-panel="shape">
+              <div class="shape-picker" aria-label="基础图形">
+                <button data-add-shape="square-solid">■</button>
+                <button data-add-shape="square-outline">□</button>
+                <button data-add-shape="circle-solid">●</button>
+                <button data-add-shape="circle-outline">○</button>
+                <button data-add-shape="diamond-solid">◆</button>
+                <button data-add-shape="diamond-outline">◇</button>
+                <button data-add-shape="quad-solid">▰</button>
+                <button data-add-shape="quad-outline">▱</button>
+              </div>
+              <div class="upload-opacity shape-opacity">
+                <span>透明度</span>
+                <input type="range" min="20" max="100" value="100" data-shape-opacity-range aria-label="图形透明度" />
+                <strong data-shape-opacity-value>100%</strong>
+              </div>
+              <div class="color-pad shape-color-pad" data-shape-color-pad>
+                <span class="color-handle" data-shape-color-handle></span>
+              </div>
+            </section>
+            <section class="editor-panel sticker-browser" data-editor-panel="sticker">
+              <div class="sticker-strip">
+                <button>✦</button>
+                <button>✧</button>
+                <button>♡</button>
+                <button>☾</button>
+                <button>◇</button>
+                <button>♪</button>
+              </div>
+              <button class="market-window" data-jump="market">去招募</button>
+            </section>
+            <section class="editor-panel upload-panel" data-editor-panel="background">
+              <button data-add-background>上传图片</button>
+              <div class="upload-opacity">
+                <span>透明度</span>
+                <input type="range" min="20" max="100" value="82" data-opacity-range aria-label="背景透明度" />
+                <strong data-opacity-value>82%</strong>
+              </div>
+              <p>立绘和背景都作为上传图片，可在这里拖动和缩放。</p>
+            </section>
+            <section class="editor-panel layer-panel" data-editor-panel="layer">
+              <div><span>选中画布单位</span><strong>上下拖动调整前后层级</strong></div>
+              <button data-layer-step="front">前移</button>
+              <button data-layer-step="back">后移</button>
+            </section>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
